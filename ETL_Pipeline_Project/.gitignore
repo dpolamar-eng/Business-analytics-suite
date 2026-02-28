@@ -1,0 +1,9 @@
+# Data Science Project Files
+__pycache__/
+*.db
+raw_data/
+data/raw/*.csv
+data/*.db
+data/processed/*.csv
+venv/
+.streamlit/

@@ -1,0 +1,24 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data and SQLite
+*.db
+*.db-journal
+
+# Project specific data outputs (users should generate these)
+ETL_Pipeline_Project/data/raw/*.csv
+ETL_Pipeline_Project/data/processed/
+Customer_Insights_Project/data/transactions.csv
+Customer_Insights_Project/data/processed_customers.csv
+
+# IDE specific
+.vscode/
+.idea/
+.DS_Store
+
+# Streamlit
+.streamlit/
