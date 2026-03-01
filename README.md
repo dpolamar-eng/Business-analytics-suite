@@ -75,11 +75,12 @@ Each project has a `main.py` to generate/process data and a Streamlit app in the
 
 ---
 
-## 📧 Contact & Feedback
-Feel free to reach out if you have questions or want to collaborate!
-*   **Name**: Disha
-*   **LinkedIn**: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
-*   **Portfolio**: [your-portfolio-website.com](https://your-portfolio-website.com)
+ ## ✍️ Author & Credits
+
+- **Developed by:** Disha Polamarasetti
+- **Role:** Data Science Student |Web Development, AI & ML Enthusiast
+- **Objective**:The objective of this project is to demonstrate end-to-end data proficiency through automated ETL pipelines, predictive modeling, and operational optimization.It aims to provide actionable business intelligence that drives customer retention, accurate revenue forecasting, and supply chain efficiency.
+- **Contact:**[GitHub](https://github.com/dpolamar-eng) | [LinkedIn Profile](https://www.linkedin.com/in/disha-pol)
 
 ---
 *Built with ❤️ to demonstrate comprehensive Data Science proficiency.*
