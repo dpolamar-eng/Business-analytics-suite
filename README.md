@@ -1,8 +1,8 @@
-# Data Science Power Portfolio 🚀
+# Business Analytics Suite Portfolio 🚀
 
 A comprehensive, production-ready portfolio showcasing end-to-end data expertise—from **Engineering** and **Analytics** to **Machine Learning**.
 
-## 🏆 Project "Power Trio"
+## 🏆 High-Impact Projects
 
 ### 1. 📊 End-to-End E-commerce ETL Pipeline
 *   **Role**: Data Engineer
@@ -22,36 +22,64 @@ A comprehensive, production-ready portfolio showcasing end-to-end data expertise
 *   **Key Skills**: Trend forecasting, Feature Engineering (Seasonality), Predictive Modeling (90-day projections).
 *   **Location**: [`/Sales_Prediction_Project`](./Sales_Prediction_Project)
 
+### 📦 4. Supply Chain: Inventory Optimization
+*   **Role**: Operations Analyst
+*   **Tech**: Python (Pandas), Plotly, Streamlit.
+*   **Key Skills**: Safety Stock calculation, Reorder Point (ROP) logic, ABC Categorization.
+*   **Location**: [`/Inventory_Optimization_Project`](./Inventory_Optimization_Project)
+
+## 🛠️ Technology Stack
+*   **Languages**: Python 3.8+, SQL (SQLite)
+*   **Data Engineering**: Pandas, NumPy, ETL Pipelines
+*   **Machine Learning**: Scikit-Learn (Linear Regression, RFM Analysis)
+*   **Visualization**: Plotly, Streamlit
+*   **Tools**: Joblib (Model Serialization), Git
+
 ---
 
 ## 🏗️ Folder Structure
-```
-data-science-portfolio
-├── ETL_Pipeline_Project     # Build: Professional Data Foundation
-├── Customer_Insights_Project # Analyze: Customer Behavior & Loyalty
-└── Sales_Prediction_Project  # Predict: Future Revenue Growth
-```
-
-## 🚀 How to Run the Portfolio
-
-### System Requirements
 ```bash
+Business-analytics-suite
+├── Customer_Insights_Project   # Analyze: Segmenting customers using RFM (Recency, Frequency, Monetary)
+├── ETL_Pipeline_Project       # Build: Simulated e-commerce ETL flow into SQLite
+├── Inventory_Optimization_Project # Optimize: Supply Chain metrics & safety stock calculation
+├── Sales_Prediction_Project    # Predict: Time-series forecasting for revenue
+└── requirements.txt            # Project dependencies
+```
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+```bash
+git clone https://github.com/dpolamar-eng/Business-analytics-suite.git
+cd Business-analytics-suite
+```
+
+### 2. Setup Environment
+It is recommended to use a virtual environment:
+```bash
+python -m venv venv
+source venv/bin/activate  # On Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-### Launch Dashboards
-1.  **ETL & SQL Dashboard**: 
-    ```bash
-    cd ETL_Pipeline_Project && python main.py && streamlit run app/dashboard.py
-    ```
-2.  **Customer Behavioral Dashboard**: 
-    ```bash
-    cd Customer_Insights_Project && python main.py && streamlit run app/app.py
-    ```
-3.  **Predictive ML Dashboard**: 
-    ```bash
-    cd Sales_Prediction_Project && python main.py && streamlit run app/app.py
-    ```
+### 3. Run the Projects
+Each project has a `main.py` to generate/process data and a Streamlit app in the `app/` folder.
+
+| Project | Data Processing | Dashboard Command |
+| :--- | :--- | :--- |
+| **ETL Pipeline** | `python ETL_Pipeline_Project/main.py` | `streamlit run ETL_Pipeline_Project/app/dashboard.py` |
+| **Customer Insights** | `python Customer_Insights_Project/main.py` | `streamlit run Customer_Insights_Project/app/app.py` |
+| **Sales Prediction** | `python Sales_Prediction_Project/main.py` | `streamlit run Sales_Prediction_Project/app/app.py` |
+| **Inventory Optimization** | `python Inventory_Optimization_Project/main.py` | `streamlit run Inventory_Optimization_Project/app/dashboard.py` |
+
+---
+
+## 📧 Contact & Feedback
+Feel free to reach out if you have questions or want to collaborate!
+*   **Name**: Disha
+*   **LinkedIn**: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
+*   **Portfolio**: [your-portfolio-website.com](https://your-portfolio-website.com)
 
 ---
 *Built with ❤️ to demonstrate comprehensive Data Science proficiency.*

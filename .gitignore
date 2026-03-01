@@ -5,20 +5,39 @@ __pycache__/
 venv/
 .env
 
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
 # Data and SQLite
 *.db
 *.db-journal
+*.sqlite
+*.sqlite3
 
 # Project specific data outputs (users should generate these)
-ETL_Pipeline_Project/data/raw/*.csv
-ETL_Pipeline_Project/data/processed/
+**/data/*
+!**/data/.gitkeep
+**/logs/*
+!**/logs/.gitkeep
+
+# Specific files that might be missed by patterns
+ETL_Pipeline_Project/data/analytics.db
 Customer_Insights_Project/data/transactions.csv
-Customer_Insights_Project/data/processed_customers.csv
+Inventory_Optimization_Project/data/*.csv
+Sales_Prediction_Project/data/*.pkl
+Sales_Prediction_Project/data/*.csv
 
 # IDE specific
 .vscode/
 .idea/
 .DS_Store
 
-# Streamlit
+# Streamlit logs and cache
 .streamlit/
+! .streamlit/config.toml
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
